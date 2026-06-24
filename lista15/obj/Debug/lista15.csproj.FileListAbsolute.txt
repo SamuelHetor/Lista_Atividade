@@ -1,0 +1,8 @@
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\lista aula\lista15\bin\Debug\lista15.exe.config
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\lista aula\lista15\bin\Debug\lista15.exe
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\lista aula\lista15\bin\Debug\lista15.pdb
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\lista aula\lista15\obj\Debug\lista15.csprojResolveAssemblyReference.cache
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\lista aula\lista15\obj\Debug\lista15.MainForm.resources
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\lista aula\lista15\obj\Debug\lista15.csproj.GenerateResource.Cache
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\lista aula\lista15\obj\Debug\lista15.exe
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\lista aula\lista15\obj\Debug\lista15.pdb
